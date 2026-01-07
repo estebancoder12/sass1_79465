@@ -1,0 +1,289 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    color: #1f3a5f;
+}
+
+h1{
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+h2, h3{
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ---------------------HEADER--------------------------*/
+header{
+    background-color: #1f3a5f;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+}
+
+header h1{
+    color: #ffffff;
+}
+
+/* NAV*/
+.navbar a{
+    color: #ffffff;
+}
+
+.navbar a:hover{
+    color: #f0a500;
+}
+
+.background-menu{
+    background-color: #1f3a5f;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* -------------------------------MAIN----------------------- */
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section{
+    padding: 20px;
+    background-color: #ffffff;
+    margin: 20px;
+    width: 90%;
+    border-radius: 10px;
+}
+
+section h2{
+    margin-bottom: 20px;
+    color: #1f3a5f;
+}
+
+/* HERO */
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* INDEX PRESENTACION */
+.grid-presentacion{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+}
+
+.propiedad-card-index{
+    background-color: #f2f4f7;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.propiedad-card-index img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.propiedad-card-index h3{
+    margin-top: 20px;
+    color: #1f3a5f;
+}
+
+
+/* ALQUILER-VENTA*/
+.container-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.container-grid div{
+    background-color: #f2f4f7;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container-grid img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.container-grid h3{
+    margin-top: 20px;
+    color: #1f3a5f;
+}
+
+/* CONTACTO */
+.main-contacto{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* FORM */
+.main-contacto form{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-contacto button{
+    width: 300px;
+    margin: 0 auto;
+    border: none;
+    padding: 10px;
+    background-color: #1f3a5f;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main-contacto button:hover{
+    background-color: #f0a500;
+    color: #1f3a5f;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group input,
+.form-group textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #1f3a5f;
+}
+
+
+/* INFO CONTACTO */
+.info-contacto{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contacto-sucursales{
+    display: flex;
+    gap: 20px;
+}
+
+.sucursal{
+    background-color: #f2f4f7;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ----------------------------------FOOTER ----------------------- */
+footer{
+    background-color: #1f3a5f;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.footer-container form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-container button{
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f0a500;
+    color: #1f3a5f;
+    cursor: pointer;
+}
+
+/* ------------------------------------MEDIAQUERIES----------------------------- */
+
+@media(max-width: 1000px){
+    .container-grid,
+    .featured-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero img{
+        height: auto;
+    }
+
+    .main-contacto{
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-sucursales{
+        flex-direction: column;
+    }
+}
+
+
+@media(max-width: 500px){
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .container-grid,
+    .featured-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,37 @@
+.main-contacto form{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-contacto button{
+    width: 300px;
+    margin: 0 auto;
+    border: none;
+    padding: 10px;
+    background-color: #1f3a5f;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main-contacto button:hover{
+    background-color: #f0a500;
+    color: #1f3a5f;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group input,
+.form-group textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #1f3a5f;
+}

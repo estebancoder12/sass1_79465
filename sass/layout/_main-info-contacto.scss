@@ -1,0 +1,29 @@
+.main-contacto{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+
+.info-contacto{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contacto-sucursales{
+    display: flex;
+    gap: 20px;
+}
+
+.sucursal{
+    background-color: #f2f4f7;
+    padding: 20px;
+    border-radius: 10px;
+}
+

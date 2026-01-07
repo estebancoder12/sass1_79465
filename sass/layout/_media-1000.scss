@@ -1,0 +1,23 @@
+@media(max-width: 1000px){
+    .container-grid,
+    .featured-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero img{
+        height: auto;
+    }
+
+    .main-contacto{
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-sucursales{
+        flex-direction: column;
+    }
+}

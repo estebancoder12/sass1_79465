@@ -1,0 +1,27 @@
+header{
+    background-color: #1f3a5f;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+}
+
+header h1{
+    color: #ffffff;
+}
+
+
+.navbar a{
+    color: #ffffff;
+}
+
+.navbar a:hover{
+    color: #f0a500;
+}
+
+.background-menu{
+    background-color: #1f3a5f;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
